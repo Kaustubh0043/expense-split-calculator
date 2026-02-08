@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Split Calculator</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div id="age-gate" class="age-gate">
+    <div class="age-gate-content">
+        <div class="age-logo">18+</div>
+        <h2>Are you above 18 years old?</h2>
+        <div class="age-buttons">
+            <button id="yes-btn">Yes</button>
+            <button id="no-btn">No</button>
+        </div>
+    </div>
+</div>
+
+<button class="theme-toggle" onclick="toggleTheme()">
+    <i class="fas fa-moon" id="themeIcon"></i>
+</button>
+
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Expense Split Calculaddator</h1>
+        <p>Track shared expenses easily and fairly.</p>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://cdn-icons-png.flaticon.com/512/2331/2331946.png" alt="Expense Illustration">
+    </div>
+</section>
+
+<div class="wrapper">
+
+    <div class="card-container">
+
+        <div class="card">
+            <h2>Add People</h2>
+            <input type="text" id="personName" placeholder="Enter name">
+            <button onclick="addPerson()">Add</button>
+            <ul id="peopleList"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Add Expense</h2>
+            <select id="payerSelect"></select>
+            <input type="number" id="amount" placeholder="Enter amount">
+            <button onclick="addExpense()">Add Expense</button>
+        </div>
+
+        <div class="card">
+            <h2>Balance Summary</h2>
+            <button onclick="calculate()">Calculate</button>
+            <div id="result"></div>
+        </div>
+
+    </div>
+
+    <div class="history-card">
+        <h2>Expense History</h2>
+        <ul id="expenseHistory"></ul>
+    </div>
+
+</div>
+
+<footer class="footer">
+    <div class="footer-left">
+        <p>© 2026 Expense Split Calculator</p>
+        <p>Built by <strong>Kaustubh Jadhav</strong> | 3rd Year CSE Student</p>
+        <p class="made-india">Made in India 🇮🇳</p>
+    </div>
+
+    <div class="social-icons">
+        <a href="https://www.instagram.com/kaustubhh.jadhav/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/share/181atUNbuX/?mibextid=wwXIfr"><i class="fab fa-facebook"></i></a>
+        <a href="https://github.com/Kaustubh0043" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="mailto:kaustubhh.jadhav@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

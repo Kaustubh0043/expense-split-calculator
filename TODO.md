@@ -1,0 +1,5 @@
+- [ ] Add age-gate HTML in index.html
+- [ ] Add CSS styles for age-gate in style.css
+- [ ] Add JavaScript logic for age-gate in script.js
+- [ ] Test the age gate functionality
+- [ ] Upload project to GitHub
